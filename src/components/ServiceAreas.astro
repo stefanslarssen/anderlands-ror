@@ -1,0 +1,32 @@
+---
+// Områder vi dekker - viktig for lokal SEO
+const areas = [
+  'Stord',
+  'Leirvik',
+  'Sagvåg',
+  'Fitjar',
+  'Bømlo',
+  'Tysnes',
+  'Huglo',
+  'Vikanes'
+];
+---
+
+<section class="py-12 bg-gray-50 border-y border-gray-100">
+  <div class="container-custom">
+    <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+      <div>
+        <h2 class="text-xl font-bold text-primary mb-1">Rørlegger i hele Sunnhordland</h2>
+        <p class="text-text/60">Vi kjører ut til:</p>
+      </div>
+
+      <div class="flex flex-wrap gap-2">
+        {areas.map((area) => (
+          <span class="inline-block bg-white px-4 py-2 rounded-full text-sm font-medium text-primary border border-gray-200">
+            {area}
+          </span>
+        ))}
+      </div>
+    </div>
+  </div>
+</section>

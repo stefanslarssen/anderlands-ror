@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 50">
+  <!-- Water drop icon -->
+  <path d="M20 8c0 0-12 14-12 22a12 12 0 0 0 24 0c0-8-12-22-12-22z" fill="#FFFFFF"/>
+  <circle cx="20" cy="28" r="4" fill="#B87333"/>
+
+  <!-- Company name -->
+  <text x="42" y="35" font-family="Inter, system-ui, sans-serif" font-size="24" font-weight="600" fill="#FFFFFF">
+    Andersland
+    <tspan fill="#B87333"> Rør</tspan>
+  </text>
+</svg>

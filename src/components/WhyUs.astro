@@ -1,0 +1,60 @@
+---
+const usps = [
+  {
+    icon: 'local',
+    title: 'Lokal på Stord',
+    description: 'Vi kjenner området og kommer raskt ut til deg.'
+  },
+  {
+    icon: 'experience',
+    title: 'Autorisert fagmann',
+    description: 'Du snakker direkte med rørleggeren som gjør jobben.'
+  },
+  {
+    icon: 'price',
+    title: 'Fast pris på forhånd',
+    description: 'Ingen overraskelser. Du får tilbud før vi starter.'
+  },
+  {
+    icon: 'quality',
+    title: 'Garanti på arbeid',
+    description: 'Vi står for kvalitet og rydder alltid etter oss.'
+  }
+];
+
+const iconPaths: Record<string, string> = {
+  local: `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>`,
+  experience: `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/>`,
+  price: `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>`,
+  quality: `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>`
+};
+---
+
+<section class="section-padding bg-white">
+  <div class="container-custom">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">
+        Hvorfor velge oss?
+      </h2>
+      <p class="text-lg text-text/70 max-w-2xl mx-auto">
+        Vi er stolte av å være en pålitelig samarbeidspartner for våre kunder på Stord.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+      {usps.map((usp) => (
+        <div class="text-center">
+          <div class="inline-flex items-center justify-center w-16 h-16 bg-accent/10 rounded-full mb-4">
+            <svg class="w-8 h-8 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true" set:html={iconPaths[usp.icon]} />
+          </div>
+          <h3 class="text-xl font-semibold text-primary mb-2">
+            {usp.title}
+          </h3>
+          <p class="text-text/70">
+            {usp.description}
+          </p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

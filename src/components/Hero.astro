@@ -1,0 +1,82 @@
+---
+interface Props {
+  title: string;
+  subtitle: string;
+  ctaPrimary?: { label: string; href: string };
+  ctaSecondary?: { label: string; href: string };
+  showBadge?: boolean;
+  backgroundImage?: string;
+}
+
+const {
+  title,
+  subtitle,
+  ctaPrimary = { label: 'Bestill befaring', href: '/kontakt' },
+  ctaSecondary = { label: 'Våre tjenester', href: '/tjenester' },
+  showBadge = true,
+  backgroundImage = 'https://source.unsplash.com/1920x1080/?plumber,pipes'
+} = Astro.props;
+---
+
+<section class="relative bg-primary text-white overflow-hidden">
+  <!-- Background image -->
+  <div class="absolute inset-0">
+    <img
+      src={backgroundImage}
+      alt=""
+      class="w-full h-full object-cover opacity-40"
+      loading="eager"
+    />
+    <div class="absolute inset-0 bg-gradient-to-r from-primary/90 via-primary/70 to-primary/50"></div>
+  </div>
+
+  <div class="container-custom relative z-10">
+    <div class="py-20 md:py-28 lg:py-36 max-w-3xl">
+      {showBadge && (
+        <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm rounded-full px-4 py-1.5 mb-6">
+          <span class="w-2 h-2 bg-green-400 rounded-full animate-pulse"></span>
+          <span class="text-sm font-medium">Rørlegger på Stord</span>
+        </div>
+      )}
+
+      <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6 text-white">
+        {title}
+      </h1>
+
+      <p class="text-xl md:text-2xl text-white/80 leading-relaxed mb-8 max-w-2xl">
+        {subtitle}
+      </p>
+
+      <div class="flex flex-col sm:flex-row gap-4">
+        <a href={ctaPrimary.href} class="btn-accent text-lg px-8 py-4">
+          {ctaPrimary.label}
+        </a>
+        <a href={ctaSecondary.href} class="btn-outline border-white text-white hover:bg-white hover:text-primary text-lg px-8 py-4">
+          {ctaSecondary.label}
+        </a>
+      </div>
+
+      <!-- Trust indicators -->
+      <div class="mt-12 flex flex-wrap items-center gap-6 text-sm text-white/70">
+        <div class="flex items-center gap-2">
+          <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+          </svg>
+          <span>Lokal på Stord</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+          </svg>
+          <span>Erfaren fagmann</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+          </svg>
+          <span>Gratis befaring</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

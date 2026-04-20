@@ -1,0 +1,63 @@
+---
+// Prosjektgalleri - vis frem utført arbeid
+const projects = [
+  {
+    title: 'Baderomsrenovering i Sagvåg',
+    category: 'Baderom',
+    image: 'https://source.unsplash.com/600x600/?bathroom,modern',
+  },
+  {
+    title: 'Gulvvarme i enebolig',
+    category: 'Varme',
+    image: 'https://source.unsplash.com/600x600/?heating,radiator',
+  },
+  {
+    title: 'Nytt røropplegg næringslokale',
+    category: 'Næring',
+    image: 'https://source.unsplash.com/600x600/?pipes,plumbing',
+  },
+  {
+    title: 'Varmepumpe-installasjon',
+    category: 'Varmepumpe',
+    image: 'https://source.unsplash.com/600x600/?hvac,heating',
+  },
+];
+---
+
+<section class="section-padding bg-white">
+  <div class="container-custom">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">
+        Tidligere prosjekter
+      </h2>
+      <p class="text-lg text-text/70 max-w-2xl mx-auto">
+        Et utvalg av jobber vi har utført for kunder på Stord og omegn.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      {projects.map((project) => (
+        <div class="group relative rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-shadow duration-300">
+          <img
+            src={project.image}
+            alt={project.title}
+            class="w-full aspect-square object-cover group-hover:scale-105 transition-transform duration-300"
+            loading="lazy"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/20 to-transparent">
+            <div class="absolute bottom-0 left-0 right-0 p-4">
+              <span class="text-accent text-sm font-medium">{project.category}</span>
+              <h3 class="text-white font-semibold">{project.title}</h3>
+            </div>
+          </div>
+        </div>
+      ))}
+    </div>
+
+    <div class="mt-10 text-center">
+      <a href="/kontakt" class="btn-primary">
+        Få tilbud på ditt prosjekt
+      </a>
+    </div>
+  </div>
+</section>

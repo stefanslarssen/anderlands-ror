@@ -1,0 +1,63 @@
+---
+// Slik jobber vi - viser prosessen fra kontakt til ferdig jobb
+const steps = [
+  {
+    number: '01',
+    title: 'Ta kontakt',
+    description: 'Ring eller send en melding med beskrivelse av oppdraget.'
+  },
+  {
+    number: '02',
+    title: 'Befaring',
+    description: 'Vi ser på jobben og gir deg et fast pristilbud – gratis og uforpliktende.'
+  },
+  {
+    number: '03',
+    title: 'Utførelse',
+    description: 'Jobben gjøres til avtalt tid. Vi holder arbeidsplassen ryddig.'
+  },
+  {
+    number: '04',
+    title: 'Ferdig',
+    description: 'Kvalitetssikret arbeid med garanti. Faktura sendes etter godkjenning.'
+  }
+];
+---
+
+<section class="section-padding bg-background">
+  <div class="container-custom">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">
+        Slik jobber vi
+      </h2>
+      <p class="text-lg text-text/70 max-w-2xl mx-auto">
+        Fra første telefon til ferdig jobb – enkelt og forutsigbart.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+      {steps.map((step, index) => (
+        <div class="relative">
+          {/* Connector line */}
+          {index < steps.length - 1 && (
+            <div class="hidden lg:block absolute top-8 left-full w-full h-0.5 bg-accent/20 -translate-x-1/2 z-0"></div>
+          )}
+
+          <div class="relative z-10 text-center">
+            <div class="inline-flex items-center justify-center w-16 h-16 bg-accent text-white text-xl font-bold rounded-full mb-4">
+              {step.number}
+            </div>
+            <h3 class="text-lg font-semibold text-primary mb-2">{step.title}</h3>
+            <p class="text-text/70 text-sm">{step.description}</p>
+          </div>
+        </div>
+      ))}
+    </div>
+
+    <div class="mt-12 text-center">
+      <a href="tel:+4741478787" class="btn-accent text-lg">
+        Start med steg 1 – ring 414 78 787
+      </a>
+    </div>
+  </div>
+</section>

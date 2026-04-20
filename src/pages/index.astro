@@ -1,0 +1,65 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Hero from '../components/Hero.astro';
+import TrustBadges from '../components/TrustBadges.astro';
+import ServiceGrid from '../components/ServiceGrid.astro';
+import Process from '../components/Process.astro';
+import Projects from '../components/Projects.astro';
+import Pricing from '../components/Pricing.astro';
+import WhyUs from '../components/WhyUs.astro';
+import Stats from '../components/Stats.astro';
+import Testimonials from '../components/Testimonials.astro';
+import GoogleReviews from '../components/GoogleReviews.astro';
+import ServiceAreas from '../components/ServiceAreas.astro';
+import FAQ from '../components/FAQ.astro';
+import ContactForm from '../components/ContactForm.astro';
+---
+
+<BaseLayout
+  title="Rørlegger Stord | Andersland Rør AS - Din lokale rørlegger"
+  description="Profesjonell rørlegger på Stord. Andersland Rør tilbyr sanitær, baderomsrenovering, varmepumpe, vann og avløp. Gratis befaring."
+>
+  <Hero
+    title="Din lokale rørlegger på Stord"
+    subtitle="Andersland Rør utfører alt innen vann, varme og sanitær. Ring Lars Helge direkte for rask hjelp eller gratis befaring."
+  />
+
+  <TrustBadges />
+
+  <ServiceGrid limit={6} />
+
+  <Process />
+
+  <Projects />
+
+  <Pricing />
+
+  <WhyUs />
+
+  <Stats />
+
+  <Testimonials />
+
+  <GoogleReviews />
+
+  <ServiceAreas />
+
+  <!-- CTA Section -->
+  <section class="section-padding bg-accent/10">
+    <div class="container-custom text-center">
+      <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">
+        Klar for å komme i gang?
+      </h2>
+      <p class="text-lg text-text/70 max-w-2xl mx-auto mb-8">
+        Ring for en uforpliktende prat, eller fyll ut skjemaet under så tar vi kontakt.
+      </p>
+      <a href="tel:+4741478787" class="btn-accent text-lg px-8 py-4">
+        Ring 414 78 787
+      </a>
+    </div>
+  </section>
+
+  <FAQ />
+
+  <ContactForm />
+</BaseLayout>

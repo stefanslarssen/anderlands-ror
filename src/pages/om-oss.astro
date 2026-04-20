@@ -1,0 +1,138 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import TrustBadges from '../components/TrustBadges.astro';
+---
+
+<BaseLayout
+  title="Om oss | Andersland Rør AS - Rørlegger Stord"
+  description="Møt Lars Helge Andersland - din lokale rørlegger på Stord. Autorisert fagmann med bred erfaring innen vann, varme og sanitær."
+>
+  <!-- Hero -->
+  <section class="bg-gradient-to-br from-primary to-primary-700 text-white py-16 md:py-24">
+    <div class="container-custom">
+      <div class="max-w-3xl">
+        <h1 class="text-4xl md:text-5xl font-bold mb-6 text-white">
+          Om Andersland Rør AS
+        </h1>
+        <p class="text-xl text-white/80 leading-relaxed">
+          Rørleggerbedrift på Stord drevet av Lars Helge Andersland. Alt innen vann, varme og sanitær.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <TrustBadges />
+
+  <!-- Om Lars Helge -->
+  <section class="section-padding bg-background">
+    <div class="container-custom">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <span class="text-accent font-medium text-sm uppercase tracking-wide">Møt rørleggeren</span>
+          <h2 class="text-3xl font-bold text-primary mt-2 mb-6">
+            Lars Helge Andersland
+          </h2>
+          <div class="space-y-4 text-text/80">
+            <p>
+              Andersland Rør AS betjener både private og bedrifter på Stord og i Sunnhordland.
+            </p>
+            <p>
+              Som autorisert rørlegger og medlem av Rørlegger på hjul-nettverket, tilbyr vi et bredt spekter av tjenester innen vann, varme og sanitær. Fra nybygg og rehabilitering til akutte uttrykninger.
+            </p>
+            <p>
+              Vi legger vekt på god kommunikasjon, ryddige arbeidsplasser og jobber som står seg over tid. Når du ringer oss, snakker du direkte med fagmannen som utfører arbeidet.
+            </p>
+          </div>
+
+          <div class="mt-8 flex flex-wrap gap-4">
+            <a href="tel:+4741478787" class="btn-accent">
+              Ring 414 78 787
+            </a>
+            <a href="/kontakt" class="btn-outline">
+              Send forespørsel
+            </a>
+          </div>
+        </div>
+
+        <!-- Bilde -->
+        <div class="rounded-xl overflow-hidden shadow-lg">
+          <img
+            src="https://source.unsplash.com/800x600/?plumber,work"
+            alt="Rørlegger på jobb"
+            class="w-full h-full object-cover aspect-[4/3]"
+            loading="lazy"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hva vi tilbyr -->
+  <section class="section-padding bg-white">
+    <div class="container-custom">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">
+          Det vi gjør best
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="text-center p-6 bg-background rounded-xl">
+          <div class="inline-flex items-center justify-center w-16 h-16 bg-accent/10 rounded-full mb-4">
+            <svg class="w-8 h-8 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold text-primary mb-2">Nybygg & renovering</h3>
+          <p class="text-text/70">
+            Komplett rørinstallasjon i nye bygg og oppgradering av eksisterende anlegg.
+          </p>
+        </div>
+
+        <div class="text-center p-6 bg-background rounded-xl">
+          <div class="inline-flex items-center justify-center w-16 h-16 bg-accent/10 rounded-full mb-4">
+            <svg class="w-8 h-8 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold text-primary mb-2">Varme & varmepumpe</h3>
+          <p class="text-text/70">
+            Vannbåren varme, gulvvarme og installasjon av varmepumper for lavere strømregning.
+          </p>
+        </div>
+
+        <div class="text-center p-6 bg-background rounded-xl">
+          <div class="inline-flex items-center justify-center w-16 h-16 bg-accent/10 rounded-full mb-4">
+            <svg class="w-8 h-8 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold text-primary mb-2">Service & reparasjon</h3>
+          <p class="text-text/70">
+            Vannlekkasje eller tilstoppet avløp? Ta kontakt så hjelper vi deg raskt.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontaktinfo kort -->
+  <section class="section-padding bg-primary text-white">
+    <div class="container-custom">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+        <div>
+          <p class="text-white/60 text-sm mb-1">Telefon</p>
+          <a href="tel:+4741478787" class="text-2xl font-bold hover:text-accent transition-colors">414 78 787</a>
+        </div>
+        <div>
+          <p class="text-white/60 text-sm mb-1">E-post</p>
+          <a href="mailto:larhe-an@online.no" class="text-xl font-semibold hover:text-accent transition-colors">larhe-an@online.no</a>
+        </div>
+        <div>
+          <p class="text-white/60 text-sm mb-1">Område</p>
+          <p class="text-xl font-semibold">Stord og Sunnhordland</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,46 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ServiceGrid from '../../components/ServiceGrid.astro';
+---
+
+<BaseLayout
+  title="Tjenester | Rørlegger Stord | Andersland Rør AS"
+  description="Se alle våre rørleggertjenester på Stord. Sanitær, baderomsrenovering, varmepumpe, vann og avløp, akutt rørlegger og mer. Kontakt oss for tilbud!"
+>
+  <!-- Hero -->
+  <section class="bg-gradient-to-br from-primary to-primary-700 text-white py-16 md:py-24">
+    <div class="container-custom">
+      <div class="max-w-3xl">
+        <h1 class="text-4xl md:text-5xl font-bold mb-6">
+          Våre tjenester
+        </h1>
+        <p class="text-xl text-primary-100 leading-relaxed">
+          Vi tilbyr et komplett utvalg av rørleggertjenester for private og bedrifter på Stord og omegn.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <ServiceGrid showTitle={false} />
+
+  <!-- CTA -->
+  <section class="section-padding bg-primary text-white">
+    <div class="container-custom text-center">
+      <h2 class="text-3xl md:text-4xl font-bold mb-4">
+        Trenger du hjelp?
+      </h2>
+      <p class="text-xl text-primary-100 max-w-2xl mx-auto mb-8">
+        Kontakt oss for en uforpliktende befaring og pristilbud.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="/kontakt" class="btn-accent text-lg px-8 py-4">
+          Bestill befaring
+        </a>
+        <a href="tel:+47XXXXXXXX" class="btn-outline border-white text-white hover:bg-white hover:text-primary text-lg px-8 py-4">
+          <!-- PLASSHOLDER: Bytt ut telefonnummer -->
+          Ring XXX XX XXX
+        </a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

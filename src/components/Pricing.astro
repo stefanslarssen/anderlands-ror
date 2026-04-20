@@ -1,0 +1,52 @@
+---
+// Prisindikatorer - skaper tillit gjennom åpenhet
+const services = [
+  {
+    name: 'Befaring',
+    price: 'Gratis',
+    note: 'Uforpliktende'
+  },
+  {
+    name: 'Timepris',
+    price: 'fra 650,-',
+    note: 'eks. mva'
+  },
+  {
+    name: 'Utkjøring',
+    price: 'fra 450,-',
+    note: 'Stord/omegn'
+  },
+  {
+    name: 'Bytte bereder',
+    price: 'fra 8000,-',
+    note: 'Inkl. arbeid'
+  }
+];
+---
+
+<section class="section-padding bg-white">
+  <div class="container-custom">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">
+        Ærlige priser
+      </h2>
+      <p class="text-lg text-text/70 max-w-2xl mx-auto">
+        Ingen overraskelser. Du får alltid pristilbud før vi starter.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6 max-w-4xl mx-auto">
+      {services.map((service) => (
+        <div class="bg-background rounded-xl p-6 text-center border border-gray-100">
+          <p class="text-text/60 text-sm mb-2">{service.name}</p>
+          <p class="text-2xl md:text-3xl font-bold text-primary mb-1">{service.price}</p>
+          <p class="text-xs text-accent">{service.note}</p>
+        </div>
+      ))}
+    </div>
+
+    <p class="text-center text-text/50 text-sm mt-8">
+      * Prisene er veiledende. Endelig pris avhenger av oppdragets omfang.
+    </p>
+  </div>
+</section>

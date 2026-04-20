@@ -1,0 +1,105 @@
+---
+interface FAQItem {
+  question: string;
+  answer: string;
+}
+
+interface Props {
+  items?: FAQItem[];
+  showTitle?: boolean;
+}
+
+const defaultItems: FAQItem[] = [
+  {
+    question: 'Hvor raskt kan dere komme?',
+    answer: 'Vi prioriterer alltid hasteoppdrag som vannlekkasjer. Ring oss direkte, så gjør vi vårt beste for å være hos deg så raskt som mulig. Responstiden avhenger av kapasitet og lokasjon.'
+  },
+  {
+    question: 'Tilbyr dere gratis befaring?',
+    answer: 'Ja, vi tilbyr gratis og uforpliktende befaring for de fleste oppdrag. Ta kontakt, så avtaler vi et tidspunkt som passer for deg.'
+  },
+  {
+    question: 'Hvilke områder dekker dere?',
+    answer: 'Vi betjener primært Stord og nærområdene, inkludert Fitjar, Bømlo og Tysnes. Kontakt oss gjerne for å høre om vi kan hjelpe deg.'
+  },
+  {
+    question: 'Hvor mye koster det å skifte varmtvannsbereder?',
+    answer: 'Prisen varierer basert på type bereder, størrelse og installasjonens kompleksitet. Kontakt oss for et uforpliktende tilbud tilpasset ditt behov.'
+  },
+  {
+    question: 'Jobber dere med både private og bedrifter?',
+    answer: 'Absolutt! Vi utfører rørleggerarbeid for privatpersoner, borettslag, bedrifter og offentlige institusjoner. Ingen jobb er for liten eller for stor.'
+  },
+  {
+    question: 'Har dere garanti på arbeidet?',
+    answer: 'Ja, vi gir garanti på utført arbeid i henhold til gjeldende regelverk. I tillegg følger produktgaranti fra leverandørene på materialer og utstyr vi installerer.'
+  }
+];
+
+const { items = defaultItems, showTitle = true } = Astro.props;
+---
+
+<section class="section-padding bg-background">
+  <div class="container-custom">
+    {showTitle && (
+      <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">
+          Ofte stilte spørsmål
+        </h2>
+        <p class="text-lg text-text/70 max-w-2xl mx-auto">
+          Her finner du svar på de vanligste spørsmålene. Ta gjerne kontakt hvis du ikke finner det du leter etter.
+        </p>
+      </div>
+    )}
+
+    <div class="max-w-3xl mx-auto space-y-4">
+      {items.map((item, index) => (
+        <div class="bg-white rounded-lg border border-gray-100 overflow-hidden" data-accordion>
+          <button
+            type="button"
+            class="w-full flex items-center justify-between p-5 text-left hover:bg-gray-50 transition-colors"
+            aria-expanded="false"
+            aria-controls={`faq-content-${index}`}
+          >
+            <span class="font-medium text-primary pr-4">{item.question}</span>
+            <svg
+              class="w-5 h-5 text-accent flex-shrink-0 transform transition-transform duration-200"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+          <div
+            id={`faq-content-${index}`}
+            class="accordion-content"
+          >
+            <div>
+              <p class="px-5 pb-5 text-text/70 leading-relaxed">
+                {item.answer}
+              </p>
+            </div>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<script>
+  document.querySelectorAll('[data-accordion]').forEach((accordion) => {
+    const button = accordion.querySelector('button');
+    const content = accordion.querySelector('.accordion-content');
+    const icon = button?.querySelector('svg');
+
+    button?.addEventListener('click', () => {
+      const isExpanded = button.getAttribute('aria-expanded') === 'true';
+
+      button.setAttribute('aria-expanded', String(!isExpanded));
+      content?.classList.toggle('open');
+      icon?.classList.toggle('rotate-180');
+    });
+  });
+</script>

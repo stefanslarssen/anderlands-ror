@@ -1,0 +1,46 @@
+---
+import ServiceCard from './ServiceCard.astro';
+import servicesData from '../content/services.json';
+
+interface Props {
+  limit?: number;
+  showTitle?: boolean;
+}
+
+const { limit, showTitle = true } = Astro.props;
+const services = limit ? servicesData.services.slice(0, limit) : servicesData.services;
+---
+
+<section class="section-padding bg-background">
+  <div class="container-custom">
+    {showTitle && (
+      <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">
+          Våre tjenester
+        </h2>
+        <p class="text-lg text-text/70 max-w-2xl mx-auto">
+          Vi tilbyr et bredt spekter av rørleggertjenester for private og bedrifter på Stord og omegn.
+        </p>
+      </div>
+    )}
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      {services.map((service) => (
+        <ServiceCard
+          title={service.title}
+          description={service.shortDesc}
+          href={`/tjenester/${service.slug}`}
+          icon={service.icon}
+        />
+      ))}
+    </div>
+
+    {limit && (
+      <div class="mt-10 text-center">
+        <a href="/tjenester" class="btn-outline">
+          Se alle tjenester
+        </a>
+      </div>
+    )}
+  </div>
+</section>

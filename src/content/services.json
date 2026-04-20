@@ -1,0 +1,139 @@
+{
+  "services": [
+    {
+      "slug": "sanitaer",
+      "title": "Sanitær",
+      "shortDesc": "Installasjon og reparasjon av toaletter, servanter, dusjer og annet sanitærutstyr.",
+      "longDesc": "Vi utfører alle typer sanitærarbeid for private og bedrifter på Stord. Fra montering av nytt sanitærutstyr til reparasjon og utskifting av eksisterende installasjoner. Vi leverer kvalitetsarbeid med fokus på funksjonalitet og holdbarhet.",
+      "icon": "toilet",
+      "seoTitle": "Sanitær Rørlegger Stord | Andersland Rør AS",
+      "seoDesc": "Profesjonell sanitærinstallasjon på Stord. Vi monterer og reparerer toaletter, servanter, dusjer og alt sanitærutstyr. Ring oss i dag!",
+      "features": [
+        "Montering av toaletter og servanter",
+        "Dusjkabinett og badekar",
+        "Reparasjon av lekkasjer",
+        "Utskifting av pakninger og sluk"
+      ]
+    },
+    {
+      "slug": "varme",
+      "title": "Varme og oppvarming",
+      "shortDesc": "Vannbåren varme, gulvvarme og radiatorsystemer for optimal komfort.",
+      "longDesc": "Vi designer og installerer effektive varmesystemer tilpasset ditt hjem eller bedrift. Vannbåren varme gir jevn og behagelig oppvarming, og kan kombineres med varmepumpe for energieffektiv drift.",
+      "icon": "fire",
+      "seoTitle": "Varmeinstallasjon Stord | Gulvvarme og Vannbåren Varme",
+      "seoDesc": "Eksperter på varmeinstallasjon på Stord. Gulvvarme, vannbåren varme og radiatorer. Få et energieffektivt varmesystem. Kontakt Andersland Rør!",
+      "features": [
+        "Vannbåren gulvvarme",
+        "Radiatorsystemer",
+        "Varmtvannsberedere",
+        "Energioptimalisering"
+      ]
+    },
+    {
+      "slug": "vann-og-avlop",
+      "title": "Vann og avløp",
+      "shortDesc": "Komplette løsninger for vanntilførsel og avløpssystemer.",
+      "longDesc": "Vi håndterer alt innen vann og avløp – fra tilkobling til kommunalt nett til installasjon av private anlegg. Våre rørleggere sikrer at vannet kommer frem der det skal, og at avløpsvannet ledes trygt bort.",
+      "icon": "droplet",
+      "seoTitle": "Vann og Avløp Rørlegger Stord | Andersland Rør AS",
+      "seoDesc": "Profesjonell vann- og avløpsinstallasjon på Stord. Tilkobling, reparasjon og vedlikehold av rør. Ring Andersland Rør for befaring!",
+      "features": [
+        "Tilkobling til kommunalt nett",
+        "Legging av nye rør",
+        "Reparasjon av avløp",
+        "Frostsikring av rør"
+      ]
+    },
+    {
+      "slug": "baderom",
+      "title": "Baderomsrenovering",
+      "shortDesc": "Totalrenovering av bad med fokus på kvalitet og design.",
+      "longDesc": "Drømmer du om et nytt bad? Vi tar hånd om hele prosessen – fra planlegging til ferdig resultat. Våre fagfolk sørger for at alle rør og installasjoner er korrekt utført, og samarbeider med flisleggere og elektrikere for et sømløst prosjekt.",
+      "icon": "bath",
+      "seoTitle": "Pusse Opp Bad Stord | Baderomsrenovering | Andersland Rør",
+      "seoDesc": "Skal du pusse opp badet? Andersland Rør på Stord hjelper deg med totalrenovering av bad. Kvalitet, design og fagmessig utførelse. Få tilbud!",
+      "features": [
+        "Totalrenovering av bad",
+        "Montering av dusjnisje",
+        "Gulvvarme på bad",
+        "Membran og sluk"
+      ]
+    },
+    {
+      "slug": "varmtvannsbereder",
+      "title": "Varmtvannsbereder",
+      "shortDesc": "Installasjon, utskifting og reparasjon av varmtvannsberedere.",
+      "longDesc": "En god varmtvannsbereder er viktig for komforten i hjemmet. Vi hjelper deg med å velge riktig størrelse og type, og utfører profesjonell installasjon. Vi bytter også ut gamle beredere og reparerer de som kan fikses.",
+      "icon": "heater",
+      "seoTitle": "Bytte Varmtvannsbereder Stord | Installasjon | Andersland Rør",
+      "seoDesc": "Trenger du ny varmtvannsbereder på Stord? Vi installerer og bytter beredere raskt og profesjonelt. Ring Andersland Rør for pristilbud!",
+      "features": [
+        "Installasjon av ny bereder",
+        "Utskifting av gammel bereder",
+        "Reparasjon og service",
+        "Rådgivning om størrelse"
+      ]
+    },
+    {
+      "slug": "varmepumpe",
+      "title": "Varmepumpe",
+      "shortDesc": "Montering og service av luft-til-vann og væske-til-vann varmepumper.",
+      "longDesc": "Spar strøm med en effektiv varmepumpe! Vi installerer varmepumper som kan kobles til ditt eksisterende varmesystem. Luft-til-vann og væske-til-vann pumper gir deg varme og varmtvann til en brøkdel av strømkostnaden.",
+      "icon": "pump",
+      "seoTitle": "Varmepumpe Installasjon Stord | Luft-til-vann | Andersland Rør",
+      "seoDesc": "Profesjonell installasjon av varmepumpe på Stord. Luft-til-vann og væske-til-vann. Spar strøm og få bedre komfort. Kontakt oss for tilbud!",
+      "features": [
+        "Luft-til-vann varmepumpe",
+        "Væske-til-vann (bergvarme)",
+        "Kobling til eksisterende anlegg",
+        "Service og vedlikehold"
+      ]
+    },
+    {
+      "slug": "rorinspeksjon",
+      "title": "Rørinspeksjon",
+      "shortDesc": "Kamerainspeksjon av rør for å avdekke tilstoppinger og skader.",
+      "longDesc": "Med moderne kamerautstyr kan vi inspisere rørene dine innvendig uten å grave eller rive. Dette gir oss mulighet til å lokalisere tilstoppinger, sprekker eller rotinntrengning, og planlegge mest mulig skånsom utbedring.",
+      "icon": "camera",
+      "seoTitle": "Rørinspeksjon Kamera Stord | Avløpsproblemer | Andersland Rør",
+      "seoDesc": "Har du treg avløp? Vi utfører rørinspeksjon med kamera på Stord. Finn feilen raskt uten å grave. Ring Andersland Rør for inspeksjon!",
+      "features": [
+        "Kamerainspeksjon av avløp",
+        "Lokalisering av tilstopping",
+        "Dokumentasjon med video",
+        "Spyling av rør"
+      ]
+    },
+    {
+      "slug": "naring",
+      "title": "Næring og industri",
+      "shortDesc": "Rørleggerløsninger for bedrifter, industri og næringsbygg.",
+      "longDesc": "Vi leverer profesjonelle rørleggertjenester til næringslivet på Stord og omegn. Fra kontorlokaler og butikker til industrianlegg – vi har kapasitet og kompetanse til å håndtere større prosjekter med stramme tidsfrister.",
+      "icon": "building",
+      "seoTitle": "Rørlegger Bedrift Stord | Næring og Industri | Andersland Rør",
+      "seoDesc": "Rørleggertjenester for bedrifter på Stord. Vi utfører installasjon og vedlikehold for næring og industri. Kontakt Andersland Rør!",
+      "features": [
+        "Næringsbygg og kontor",
+        "Industrianlegg",
+        "Serviceavtaler",
+        "Prosjektledelse"
+      ]
+    },
+    {
+      "slug": "rehabilitering",
+      "title": "Rehabilitering",
+      "shortDesc": "Oppgradering og utskifting av gamle rørsystemer.",
+      "longDesc": "Gamle rør kan gi problemer med lekkasjer, dårlig vanntrykk og forurensning. Vi rehabiliterer rørsystemer i boliger og bygg, enten ved tradisjonell utskifting eller moderne relining-teknikker som minimerer inngrep.",
+      "icon": "wrench",
+      "seoTitle": "Rehabilitering Rør Stord | Utskifting av Rør | Andersland Rør",
+      "seoDesc": "Trenger du rehabilitering av rørsystemet? Andersland Rør på Stord bytter ut gamle rør og oppgraderer anlegget ditt. Få tilbud i dag!",
+      "features": [
+        "Utskifting av gamle rør",
+        "Relining av avløp",
+        "Oppgradering av stigeledninger",
+        "Stambytte"
+      ]
+    }
+  ]
+}
